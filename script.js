@@ -260,6 +260,13 @@ function puplis(){
         document.getElementById('puplis').style.bottom = '-200%';
     }, 3500);
 }
+function closeNotUpdated(){
+    document.getElementById('notUpdated').style.opacity = '0';
+    document.getElementById('notUpdated').style.transform = 'scale(0.95)';
+    setTimeout(() => {
+        document.getElementById('notUpdated').style.display = 'none';
+    }, 300);
+}
 
 function showFeeInfo(){
     document.getElementById('feeInfoBg').style.display = 'block';

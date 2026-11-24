@@ -247,6 +247,63 @@ body{
     z-index: 1;
     transition: 0.2s;
 }
+#notUpdated{
+    width: 100%;
+    height: 100%;
+    background-color: #ebebeb;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 15;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 0.3s;
+}
+#notUpdated .fa-circle-xmark{
+    font-size: 100px;
+    color: red;
+}
+#notUpdated h1{
+    font-size: 35px;
+    margin-top: 30px;
+}
+#notUpdated h2{
+    font-size: 25px;
+    margin-top: 10px;
+}
+#notUpdated p{
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+#notUpdated span{
+    font-style: italic;
+    color: slategrey;
+}
+#notUpdated button{
+    width: 200px;
+    height: 50px;
+    border-radius: 25px;
+    background-color: #6f4827;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#notUpdated button:hover{
+    opacity: 0.7;
+}
+#notUpdated button:active{
+    opacity: 0.2;
+}
 
 #profilisLogin{
     display: flex;
@@ -2298,6 +2355,12 @@ form{
     #puplis{
         width: 60%;
         margin-left: -30%;
+    }
+    #notUpdated button:hover{
+        opacity: 1;
+    }
+    #notUpdated button:active{
+        opacity: 0.2;
     }
     #keypad button:hover{
         opacity: 1;
