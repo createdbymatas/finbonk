@@ -1,5 +1,5 @@
 // išjungti right-click
-document.addEventListener('contextmenu', (e) => e.preventDefault());
+// document.addEventListener('contextmenu', (e) => e.preventDefault());
 
 // išjungti f12, ctrl+shift+i, ctrl+shift+j, ctrl+u (inspect tool)
 function ctrlShiftKey(e, keyCode) {
@@ -256,7 +256,7 @@ function showFeeInfo(){
     document.getElementById('feeInfoBg').style.display = 'block';
     setTimeout(() => {
         document.getElementById('feeInfoBg').style.opacity = '1';
-        document.getElementById('feeInfo').style.bottom = '0';
+        document.getElementById('feeInfo').style.bottom = '15px';
     }, 10);
 }
 function hideFeeInfo(){
@@ -270,7 +270,7 @@ function showReturnUntilInfo(){
     document.getElementById('returnUntilInfoBg').style.display = 'block';
     setTimeout(() => {
         document.getElementById('returnUntilInfoBg').style.opacity = '1';
-        document.getElementById('returnUntilInfo').style.bottom = '0';
+        document.getElementById('returnUntilInfo').style.bottom = '15px';
     }, 10);
 }
 function hideReturnUntilInfo(){
@@ -284,7 +284,7 @@ function showInterestRateInfo(){
     document.getElementById('interestRateInfoBg').style.display = 'block';
     setTimeout(() => {
         document.getElementById('interestRateInfoBg').style.opacity = '1';
-        document.getElementById('interestRateInfo').style.bottom = '0';
+        document.getElementById('interestRateInfo').style.bottom = '15px';
     }, 10);
 }
 function hideInterestRateInfo(){
@@ -344,7 +344,7 @@ function atidarytiKonsultacijas(){
     closeNotifications();
     setTimeout(() => {
         document.getElementById('addOnsRedirectBg').style.opacity = '1';
-        document.getElementById('addOnsRedirect').style.bottom = '0';
+        document.getElementById('addOnsRedirect').style.bottom = '15px';
     }, 10);
     setTimeout(() => {
         window.open('https://createdbymatas.github.io/konsultacijos/')
@@ -364,7 +364,7 @@ function atidarytiKorteliuSkaitytuva(){
     closeNotifications();
     setTimeout(() => {
         document.getElementById('addOnsRedirectBg').style.opacity = '1';
-        document.getElementById('addOnsRedirect').style.bottom = '0';
+        document.getElementById('addOnsRedirect').style.bottom = '15px';
     }, 10);
     setTimeout(() => {
         window.open('https://createdbymatas.github.io/mokejimas/')
@@ -833,7 +833,7 @@ function openReceivePaymentWindow(){
     document.getElementById('receivePaymentWindowBg').style.display = 'block';
     setTimeout(() => {
         document.getElementById('receivePaymentWindowBg').style.opacity = '1';
-        document.getElementById('receivePaymentWindow').style.bottom = '0';
+        document.getElementById('receivePaymentWindow').style.bottom = '15px';
     }, 10);
     closeSettings();
     closeNotifications();

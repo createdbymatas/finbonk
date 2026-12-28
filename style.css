@@ -343,7 +343,7 @@ body{
     width: auto;
     height: auto;
     position: absolute;
-    top: 50px;
+    top: 30px;
     left: 0;
     right: 0;
     padding: 15px;
@@ -586,6 +586,21 @@ h4{
 #pinigines p{
     font-size: 17px;
 }
+#pinigines .boldP{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+#pinigines .boldP i{
+    width: 30px;
+    height: 30px;
+    background-color: #ebebeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    margin-right: 5px;
+}
 #balanceInOverview{
     font-weight: 600;
     font-size: 30px;
@@ -654,17 +669,17 @@ h4{
     backdrop-filter: blur(4px);
 }
 #receivePaymentWindow{
-    width: 100%;
+    width: calc(100% - 30px);
     height: auto;
     position: fixed;
     bottom: -200%;
-    left: 0;
-    right: 0;
+    left: 15px;
+    right: 15px;
     z-index: 40;
     background-color: #f5f5f5;
     padding: 15px;
-    border-radius: 25px 25px 0 0;
-    transition: 0.3s;
+    border-radius: 25px;
+    transition: 0.3s ease-out;
 }
 #closeReceivePaymentWindowText{
     color: #202020;
@@ -739,9 +754,6 @@ h4{
 }
 #operations{
     width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     cursor: pointer;
     background-color: #ffffff;
     padding: 10px;
@@ -919,17 +931,17 @@ h4{
     backdrop-filter: blur(4px);
 }
 #addOnsRedirect{
-    width: 100%;
+    width: calc(100% - 30px);
     height: auto;
     position: fixed;
     bottom: -100%;
-    left: 0;
-    right: 0;
+    left: 15px;
+    right: 15px;
     z-index: 40;
     background-color: #f5f5f5;
     padding: 15px;
-    border-radius: 25px 25px 0 0;
-    transition: 0.3s;
+    border-radius: 25px;
+    transition: 0.3s ease-out;
 }
 #addOnsRedirect p{
     margin-left: 10px;
@@ -966,17 +978,17 @@ h4{
     backdrop-filter: blur(4px);
 }
 #feeInfo{
-    width: 100%;
+    width: calc(100% - 30px);
     height: auto;
     position: fixed;
     bottom: -100%;
-    left: 0;
-    right: 0;
+    left: 15px;
+    right: 15px;
     z-index: 40;
     background-color: #f5f5f5;
     padding: 15px;
-    border-radius: 25px 25px 0 0;
-    transition: 0.3s;
+    border-radius: 25px;
+    transition: 0.3s ease-out;
 }
 #feeInfoHideText{
     color: #202020;
@@ -1024,17 +1036,17 @@ h4{
     backdrop-filter: blur(4px);
 }
 #returnUntilInfo{
-    width: 100%;
+    width: calc(100% - 30px);
     height: auto;
     position: fixed;
     bottom: -100%;
-    left: 0;
-    right: 0;
+    left: 15px;
+    right: 15px;
     z-index: 40;
     background-color: #f5f5f5;
     padding: 15px;
-    border-radius: 25px 25px 0 0;
-    transition: 0.3s;
+    border-radius: 25px;
+    transition: 0.3s ease-out;
 }
 #returnUntilInfoHideText{
     color: #202020;
@@ -1082,17 +1094,17 @@ h4{
     backdrop-filter: blur(4px);
 }
 #interestRateInfo{
-    width: 100%;
+    width: calc(100% - 30px);
     height: auto;
     position: fixed;
     bottom: -100%;
-    left: 0;
-    right: 0;
+    left: 15px;
+    right: 15px;
     z-index: 40;
     background-color: #f5f5f5;
     padding: 15px;
-    border-radius: 25px 25px 0 0;
-    transition: 0.3s;
+    border-radius: 25px;
+    transition: 0.3s ease-out;
 }
 #interestRateInfoHideText{
     color: #202020;
@@ -2073,6 +2085,7 @@ input::-webkit-inner-spin-button {
 .operacijaWindow h2{
     cursor: pointer;
     transition: 0.3s;
+    margin-bottom: 15px;
 }
 .operacijaWindow h2:hover{
     opacity: 0.7;
@@ -2089,18 +2102,32 @@ input::-webkit-inner-spin-button {
     padding: 15px;
     margin-top: 5px;
     position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+}
+.operacijosDuomenys h3{
+    font-size: 18px;
+    cursor: default;
 }
 .operacijosDuomenys p{
     font-size: 20px;
-    text-align: right;
     cursor: default;
 }
+.operFinbonkPinigine{
+    font-size: 15px;
+    font-weight: 400;
+}
+.operacijosSuma{
+    font-size: 40px;
+    text-align: center;
+    cursor: default;
+    font-weight: 600;
+}
 .operacijosData{
-    margin-top: 10px;
-    border-radius: 25px 25px 5px 5px;
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+.moketojas{
+    border-radius: 25px 25px 0 0 ;
 }
 .isklotine{
     width: 100%;
@@ -2111,6 +2138,10 @@ input::-webkit-inner-spin-button {
     padding: 15px;
     margin-top: 5px;
     position: relative;
+}
+
+.isklotine h3{
+    font-size: 18px;
 }
 .isklotine p{
     font-size: 17px;
@@ -2382,22 +2413,6 @@ form{
         top: 15px;
     }
     #whatsapp p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
-    }
-    .operacijosDuomenys{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    .operacijosDuomenys h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    .operacijosDuomenys p{
         width: 100%;
         text-align: right;
         margin-top: 5px;

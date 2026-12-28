@@ -133,7 +133,7 @@
         <button ontouchstart id="payOut" onclick="openIsmoka()"><i class="fa-solid fa-arrow-up"></i> Išmokėti</button>
         <button ontouchstart id="receivePayment" onclick="openReceivePaymentWindow()"><i class="fa-solid fa-arrow-down"></i> Gauti mokėjimą</button>
         <div ontouchstart id="operations" onclick="openOperations()">
-            <p class="boldP">Operacijos</p>
+            <p class="boldP"><i class="fa-solid fa-money-bills"></i> Operacijos</p>
         </div>
         <div id="skolos">
             <div>
@@ -184,7 +184,7 @@
         <p id="receivePaymentInfoText2"><b>Gavėjas:</b> MATAS KASPARAVIČIUS <i onclick="copyGavejas()" class="fa-regular fa-copy"></i></p>
         <p id="receivePaymentInfoText3"><b>Sąskaitos nr.:</b> LT507300010159683951 <i onclick="copySaskaita()" class="fa-regular fa-copy"></i></p>
         <p id="receivePaymentInfoText4"><b>Bankas:</b> Swedbank AB</p>
-        <p id="receivePaymentInfoText5"><b>Paskirtis:</b> FINBONK (Ieva Kasparavičiūtė) <i onclick="copyPaskirtis()" class="fa-regular fa-copy"></i></p>
+        <p id="receivePaymentInfoText5"><b>Mokėjimo paskirtis:</b> FINBONK (Ieva Kasparavičiūtė) <i onclick="copyPaskirtis()" class="fa-regular fa-copy"></i></p>
         <p id="receivePaymentInfoText6"><i class="fa-solid fa-circle-exclamation"></i> Būtinai įsitikinkite, jog nurodėte pateiktą pervedimo paskirtį, kad mokėjimas būtų įskaitytas į jūsų sąskaitą</p>
         <p id="receivePaymentInfoText7">Jei norite, kad pervedimą atliktų kitas asmuo, galite nukopijuoti žinutės tekstą su visa gavėjo informacija ir ją išsiųsti mokėtojui:</p>
         <button ontouchstart id="copyReceivePaymentText" onclick="copyMessage()"><i class="fa-regular fa-copy" style="color: #f5f5f5;"></i> Kopijuoti informacijos tekstą - žinutę</button>
@@ -192,7 +192,7 @@
 Gavėjas: MATAS KASPARAVIČIUS,
 Sąskaitos nr.: LT507300010159683951,
 Bankas: Swedbank AB,
-Paskirtis: FINBONK (Ieva Kasparavičiūtė).
+Mokėjimo paskirtis: FINBONK (Ieva Kasparavičiūtė).
 Ačiū</pre>
     </div>
 
@@ -381,8 +381,12 @@ Ačiū</pre>
             <h3>Operacijos</h3>
             <h4>2026 m. rugpjūtis</h3>
             <!-- <div ontouchstart class="operacija" style="border-radius: 25px 25px 5px 5px;" onclick="openOperacija75()">
-                <p>XX-XX <b>XXXXX</b> <i class="fa-solid fa-chevron-right"></i></p>
-                <p class="boldP">XX,XX €</p>
+                <i class="fa-regular"></i>
+                <div>
+                    <p class="operName"><b>XXXXX</b></p>
+                    <p>XX-XX</p>
+                </div>
+                <p class="boldP">0,00 €</p>
             </div> -->
             <div ontouchstart class="operacija" style="border-radius: 25px 25px 5px 5px;" onclick="openOperacija74()">
                 <i class="fa-regular fa-credit-card"></i>
@@ -435,7 +439,7 @@ Ačiū</pre>
             <div ontouchstart class="operacija" onclick="openOperacija68()">
                 <i class="fa-solid fa-wallet"></i>
                 <div>
-                    <p class="operName"><b>Ieva Kasparavičiūtė (Swedbank AB)</b></p>
+                    <p class="operName"><b>Matas Kasparavičius (Swedbank AB)</b></p>
                     <p>08-03</p>
                 </div>
                 <p class="boldP pajamos">+20,00 €</p>
@@ -1070,21 +1074,20 @@ Ačiū</pre>
 
     <div id="operacija1" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija1()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-01, antradienis</p>
+        <p class="operacijosSuma islaidos">-1,22 €</p>
+        <p class="operacijosData">2025-07-01, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Instagram pagalba</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Post'o pavadinimo išrinkimas</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-1,22 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1100,21 +1103,20 @@ Ačiū</pre>
     </div>
     <div id="operacija2" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija2()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-01, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+1,22 €</p>
+        <p class="operacijosData">2025-07-01, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka iš sąskaitos LT037300010168803573</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+1,22 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka iš sąskaitos LT037300010168803573</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1126,21 +1128,20 @@ Ačiū</pre>
     </div>
     <div id="operacija3" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija3()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-01, antradienis</p>
+        <p class="operacijosSuma islaidos">-0,31 €</p>
+        <p class="operacijosData">2025-07-01, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Instagram pagalba</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Post'o pavadinimo išrinkimas</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,31 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1156,16 +1157,19 @@ Ačiū</pre>
     </div>
     <div id="operacija4" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija4()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-01, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+0,31 €</p>
+        <p class="operacijosData">2025-07-01, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
+        </div>
+        <div class="operacijosDuomenys">
+            <h3>Mokėjimo paskirtis</h3>
             <p>Įmoka iš sąskaitos LT037300010168803573</p>
         </div>
         <div class="operacijosDuomenys">
@@ -1182,21 +1186,20 @@ Ačiū</pre>
     </div>
     <div id="operacija5" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija5()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-07, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-0,82 €</p>
+        <p class="operacijosData">2025-07-07, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>JUDU (Vilniaus viešasis transportas)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>4 x 30 min VVT bilietai</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,82 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1212,21 +1215,20 @@ Ačiū</pre>
     </div>
     <div id="operacija6" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija6()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-08, antradienis</p>
+        <p class="operacijosSuma islaidos">-0,21 €</p>
+        <p class="operacijosData">2025-07-08, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>JUDU (Vilniaus viešasis transportas)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>1 x 30 min VVT bilietai</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,21 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1242,21 +1244,20 @@ Ačiū</pre>
     </div>
     <div id="operacija7" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija7()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-11, penktadienis</p>
+        <p class="operacijosSuma islaidos">-0,60 €</p>
+        <p class="operacijosData">2025-07-11, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>JUDU (Vilniaus viešasis transportas)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>2 x 30 min VVT bilietai</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,60 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1272,16 +1273,19 @@ Ačiū</pre>
     </div>
     <div id="operacija8" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija8()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-13, sekmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+1,63 €</p>
+        <p class="operacijosData">2025-07-13, sekmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
+        </div>
+        <div class="operacijosDuomenys">
+            <h3>Mokėjimo paskirtis</h3>
             <p>Įmoka iš sąskaitos LT037300010168803573</p>
         </div>
         <div class="operacijosDuomenys">
@@ -1298,21 +1302,20 @@ Ačiū</pre>
     </div>
     <div id="operacija9" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija9()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-16, trečiadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+4,80 €</p>
+        <p class="operacijosData">2025-07-16, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+4,80 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1328,21 +1331,20 @@ Ačiū</pre>
     </div>
     <div id="operacija10" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija10()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-16, trečiadienis</p>
+        <p class="operacijosSuma islaidos">-4,80 €</p>
+        <p class="operacijosData">2025-07-16, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-4,80 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1354,21 +1356,20 @@ Ačiū</pre>
     </div>
     <div id="operacija11" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija11()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-18, penktadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+3,80 €</p>
+        <p class="operacijosData">2025-07-18, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+3,80 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1384,21 +1385,20 @@ Ačiū</pre>
     </div>
     <div id="operacija12" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija12()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-07-18, penktadienis</p>
+        <p class="operacijosSuma islaidos">-3,80 €</p>
+        <p class="operacijosData">2025-07-18, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-3,80 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1410,21 +1410,20 @@ Ačiū</pre>
     </div>
     <div id="operacija13" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija13()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-01, penktadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+17,00 €</p>
+        <p class="operacijosData">2025-08-01, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+17,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1436,21 +1435,20 @@ Ačiū</pre>
     </div>
     <div id="operacija14" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija14()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-04, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+10,00 €</p>
+        <p class="operacijosData">2025-08-04, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+10,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1462,21 +1460,20 @@ Ačiū</pre>
     </div>
     <div id="operacija15" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija15()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-04, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-27,00 €</p>
+        <p class="operacijosData">2025-08-04, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-27,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1492,21 +1489,20 @@ Ačiū</pre>
     </div>
     <div id="operacija16" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija16()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-11, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+17,10 €</p>
+        <p class="operacijosData">2025-08-11, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+17,10 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1518,21 +1514,20 @@ Ačiū</pre>
     </div>
     <div id="operacija17" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija17()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-11, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+4,70 €</p>
+        <p class="operacijosData">2025-08-11, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+4,70 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1548,21 +1543,20 @@ Ačiū</pre>
     </div>
     <div id="operacija18" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija18()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-11, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-21,80 €</p>
+        <p class="operacijosData">2025-08-11, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-21,80 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1578,21 +1572,20 @@ Ačiū</pre>
     </div>
     <div id="operacija19" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija19()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-12, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+5,00 €</p>
+        <p class="operacijosData">2025-08-12, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+5,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1604,21 +1597,20 @@ Ačiū</pre>
     </div>
     <div id="operacija20" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija20()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-12, antradienis</p>
+        <p class="operacijosSuma islaidos">-5,00 €</p>
+        <p class="operacijosData">2025-08-12, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-5,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1634,21 +1626,20 @@ Ačiū</pre>
     </div>
     <div id="operacija21" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija21()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-19, antradienis</p>
+        <p class="operacijosSuma islaidos">-0,92 €</p>
+        <p class="operacijosData">2025-08-19, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>JUDU (Vilniaus viešasis transportas)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>4 x 30 min VVT bilietai</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,92 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1664,21 +1655,20 @@ Ačiū</pre>
     </div>
     <div id="operacija22" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija22()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-25, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-0,03 €</p>
+        <p class="operacijosData">2025-08-25, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2025-08-19 skolą „JUDU (Vilniaus viešasis transportas)“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,03 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1690,21 +1680,20 @@ Ačiū</pre>
     </div>
     <div id="operacija23" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija23()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-25, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+4,50 €</p>
+        <p class="operacijosData">2025-08-25, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+4,50 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1720,21 +1709,20 @@ Ačiū</pre>
     </div>
     <div id="operacija24" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija24()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-26, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+0,95 €</p>
+        <p class="operacijosData">2025-08-26, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+0,95 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1746,21 +1734,20 @@ Ačiū</pre>
     </div>
     <div id="operacija25" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija25()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-26, antradienis</p>
+        <p class="operacijosSuma islaidos">-4,50 €</p>
+        <p class="operacijosData">2025-08-26, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-4,50 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1776,21 +1763,20 @@ Ačiū</pre>
     </div>
     <div id="operacija26" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija26()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-08-27, trečiadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+20,00 €</p>
+        <p class="operacijosData">2025-08-27, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Marė Elzė Kasparavičienė (grynieji)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Dovana</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+20,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Dovana</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1802,21 +1788,20 @@ Ačiū</pre>
     </div>
     <div id="operacija27" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija27()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-09-15, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-20,00 €</p>
+        <p class="operacijosData">2025-09-15, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-20,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1832,21 +1817,20 @@ Ačiū</pre>
     </div>
     <div id="operacija28" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija28()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-10-11, šeštadienis</p>
+        <p class="operacijosSuma islaidos">-4,18 €</p>
+        <p class="operacijosData">2025-10-11, šeštadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Caffeine Vilnius Vilnius 000LT</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Kava. Pumpkin Spice Latte</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-4,18 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1862,21 +1846,20 @@ Ačiū</pre>
     </div>
     <div id="operacija29" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija29()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-10-19, sekmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+4,18 €</p>
+        <p class="operacijosData">2025-10-19, sekmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Skola kazkokia“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+4,18 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Skola kazkokia“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1888,21 +1871,20 @@ Ačiū</pre>
     </div>
     <div id="operacija30" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija30()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-11-06, ketvirtadienis</p>
+        <p class="operacijosSuma islaidos">-5,81 €</p>
+        <p class="operacijosData">2025-11-06, ketvirtadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Caffeine Vilnius Vilnius 000LT</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Kava, Lotus sūrio pyragas</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-5,81 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1918,21 +1900,20 @@ Ačiū</pre>
     </div>
     <div id="operacija31" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija31()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-11-10, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-0,17 €</p>
+        <p class="operacijosData">2025-11-10, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2025-11-06 skolą „Caffeine Vilnius Vilnius 000LT“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,17 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1944,21 +1925,20 @@ Ačiū</pre>
     </div>
     <div id="operacija32" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija32()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-11-11, antradienis</p>
+        <p class="operacijosSuma islaidos">-0,18 €</p>
+        <p class="operacijosData">2025-11-11, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2025-11-06 skolą „Caffeine Vilnius Vilnius 000LT“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,18 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1970,21 +1950,20 @@ Ačiū</pre>
     </div>
     <div id="operacija33" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija33()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-11-11, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+6,16 €</p>
+        <p class="operacijosData">2025-11-11, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Nenuoru“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+6,16 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Nenuoru“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -1996,21 +1975,20 @@ Ačiū</pre>
     </div>
     <div id="operacija34" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija34()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-12-08, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+19,80 €</p>
+        <p class="operacijosData">2025-12-08, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Prekės „Komplektā 2 preces“ pardavimas</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+19,80 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Prekės „Komplektā 2 preces“ pardavimas</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2022,21 +2000,20 @@ Ačiū</pre>
     </div>
     <div id="operacija35" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija35()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2025-12-11, ketvirtadienis</p>
+        <p class="operacijosSuma islaidos">-19,80 €</p>
+        <p class="operacijosData">2025-12-11, ketvirtadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT03730001016880357</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-19,80 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2052,21 +2029,20 @@ Ačiū</pre>
     </div>
     <div id="operacija36" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija36()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-01-03, šeštadienis</p>
+        <p class="operacijosSuma islaidos">-3,00 €</p>
+        <p class="operacijosData">2026-01-03, šeštadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Nintendo CA1539695816 60528 Frankfurt am</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>„Overcooked! All You Can Eat“ žaidimas</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-3,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2078,21 +2054,20 @@ Ačiū</pre>
     </div>
     <div id="operacija37" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija37()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-08, trečiadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+6,20 €</p>
+        <p class="operacijosData">2026-04-08, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Matas Kasparavičius</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Vero Cafe matchytė</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+6,20 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Vero Cafe matchytė</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2104,21 +2079,20 @@ Ačiū</pre>
     </div>
     <div id="operacija38" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija38()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-08, trečiadienis</p>
+        <p class="operacijosSuma islaidos">-11,95 €</p>
+        <p class="operacijosData">2026-04-08, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>DGLLT0001579105 Vilnius 000LT</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>NYX PROFESSIONAL MAKEUP Epic Ink Glitz Eyeliner Akių apvadas</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-11,95 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2134,21 +2108,20 @@ Ačiū</pre>
     </div>
     <div id="operacija39" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija39()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-08, trečiadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+5,75 €</p>
+        <p class="operacijosData">2026-04-08, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Mimauza“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+5,75 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Mimauza“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2160,21 +2133,20 @@ Ačiū</pre>
     </div>
     <div id="operacija40" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija40()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-08, trečiadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+15,00 €</p>
+        <p class="operacijosData">2026-04-08, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (grynieji)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+15,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2186,21 +2158,20 @@ Ačiū</pre>
     </div>
     <div id="operacija41" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija41()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-08, trečiadienis</p>
+        <p class="operacijosSuma islaidos">-15,00 €</p>
+        <p class="operacijosData">2026-04-08, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT03730001016880357</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-15,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2216,21 +2187,20 @@ Ačiū</pre>
     </div>
     <div id="operacija42" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija42()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-17, penktadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+2,00 €</p>
+        <p class="operacijosData">2026-04-17, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Prekės „Metalinės pakabos drabužiams“ pardavimas - pusė sumos (pasidalijimas)</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+2,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Prekės „Metalinės pakabos drabužiams“ pardavimas - pusė sumos (pasidalijimas)</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2242,21 +2212,20 @@ Ačiū</pre>
     </div>
     <div id="operacija43" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija43()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-17, penktadienis</p>
+        <p class="operacijosSuma islaidos">-2,00 €</p>
+        <p class="operacijosData">2026-04-17, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT03730001016880357</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-2,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2272,21 +2241,20 @@ Ačiū</pre>
     </div>
     <div id="operacija44" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija44()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-20, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-5,25 €</p>
+        <p class="operacijosData">2026-04-20, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Pervedimas Ieva Kasparavičiūtė prašymu į sąskaitą LT03730001016880357</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-5,25 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2302,21 +2270,20 @@ Ačiū</pre>
     </div>
     <div id="operacija45" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija45()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-27, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+5,05 €</p>
+        <p class="operacijosData">2026-04-27, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Prasom“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+5,05 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Prasom“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2328,21 +2295,20 @@ Ačiū</pre>
     </div>
     <div id="operacija46" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija46()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-27, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-0,16 €</p>
+        <p class="operacijosData">2026-04-27, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2026-04-20 skolą „Ieva Kasparavičiūtė (Swedbank AB)“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,16 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2354,21 +2320,20 @@ Ačiū</pre>
     </div>
     <div id="operacija47" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija47()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-04-27, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+0,36 €</p>
+        <p class="operacijosData">2026-04-27, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - nenurodyta</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+0,36 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - nenurodyta</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2380,21 +2345,20 @@ Ačiū</pre>
     </div>
     <div id="operacija48" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija48()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-05-04, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-16,75 €</p>
+        <p class="operacijosData">2026-05-04, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>AMAZON* N63S91HT4 1855 LUXEMBOURG</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Užsakymas puslapyje „amazon.de“, sudarytas iš: „Rael Pimple Pat...“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-16,75 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2410,21 +2374,20 @@ Ačiū</pre>
     </div>
     <div id="operacija49" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija49()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-05-11, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-0,50 €</p>
+        <p class="operacijosData">2026-05-11, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2026-05-04 skolą „Užsakymas puslapyje „amazon.de“, sudarytas iš: „Rael Pimple Pat...““</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,50 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2436,21 +2399,20 @@ Ačiū</pre>
     </div>
     <div id="operacija50" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija50()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-05-11, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+17,25 €</p>
+        <p class="operacijosData">2026-05-11, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Skola“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+17,25 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Skola“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2462,21 +2424,20 @@ Ačiū</pre>
     </div>
     <div id="operacija51" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija51()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-05-30, šeštadienis</p>
+        <p class="operacijosSuma islaidos">-56,93 €</p>
+        <p class="operacijosData">2026-05-30, šeštadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>AMAZON LUXEMBOURG LU LU</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Užsakymas puslapyje „amazon.de“, sudarytas iš: „Why Has Nobody ...“, „Rael Pimple Pat...“, „How to Talk to ...“, „Stop Overthinki...“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-56,93 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2492,21 +2453,20 @@ Ačiū</pre>
     </div>
     <div id="operacija52" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija52()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-05-31, sekmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+53,93 €</p>
+        <p class="operacijosData">2026-05-31, sekmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (grynieji)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+53,93 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2518,21 +2478,20 @@ Ačiū</pre>
     </div>
     <div id="operacija53" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija53()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-06-01, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+1,80 €</p>
+        <p class="operacijosData">2026-06-01, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Vinted UAB</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Prekės „Vero Moda baltos kojinės“ pardavimas (pirkėjas: rugileko)</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+1,80 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Prekės „Vero Moda baltos kojinės“ pardavimas (pirkėjas: rugileko)</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2544,21 +2503,20 @@ Ačiū</pre>
     </div>
     <div id="operacija54" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija54()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-06-02, antradienis</p>
+        <p class="operacijosSuma islaidos">-1,43 €</p>
+        <p class="operacijosData">2026-06-02, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>AMAZON LUXEMBOURG LU LU</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Pakartotinis užsakymas puslapyje (trūkstama suma pasikeitus prekių kainai) „amazon.de“, sudarytas iš: „Why Has Nobody ...“, „Rael Pimple Pat...“, „How to Talk to ...“, „Stop Overthinki...“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-1,43 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2570,21 +2528,20 @@ Ačiū</pre>
     </div>
     <div id="operacija55" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija55()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-06-05, penktadienis</p>
+        <p class="operacijosSuma islaidos">-0,37 €</p>
+        <p class="operacijosData">2026-06-05, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,37 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2600,21 +2557,20 @@ Ačiū</pre>
     </div>
     <div id="operacija56" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija56()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-02, ketvirtadienis</p>
+        <p class="operacijosSuma islaidos">-60,33 €</p>
+        <p class="operacijosData">2026-07-02, ketvirtadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>AMAZON LUXEMBOURG LU LU</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Užsakymas puslapyje „amazon.de“, sudarytas iš: „DJI Mic Mini (2...“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-60,33 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2630,21 +2586,20 @@ Ačiū</pre>
     </div>
     <div id="operacija57" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija57()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-02, ketvirtadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+50,00 €</p>
+        <p class="operacijosData">2026-07-02, ketvirtadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Ausis“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+50,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Ausis“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2656,21 +2611,20 @@ Ačiū</pre>
     </div>
     <div id="operacija58" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija58()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-06, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-1,81 €</p>
+        <p class="operacijosData">2026-07-06, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2026-07-02 skolą „Užsakymas puslapyje „amazon.de“, sudarytas iš: „DJI Mic Mini (2...““</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-1,81 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2682,21 +2636,20 @@ Ačiū</pre>
     </div>
     <div id="operacija59" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija59()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-07, antradienis</p>
+        <p class="operacijosSuma islaidos">-1,86 €</p>
+        <p class="operacijosData">2026-07-07, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2026-07-02 skolą „Užsakymas puslapyje „amazon.de“, sudarytas iš: „DJI Mic Mini (2...““</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-1,86 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2708,21 +2661,20 @@ Ačiū</pre>
     </div>
     <div id="operacija60" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija60()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-07, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+50,00 €</p>
+        <p class="operacijosData">2026-07-07, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (grynieji)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+50,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2734,21 +2686,20 @@ Ačiū</pre>
     </div>
     <div id="operacija61" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija61()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-08, trečiadienis</p>
+        <p class="operacijosSuma islaidos">-36,00 €</p>
+        <p class="operacijosData">2026-07-08, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-36,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2760,21 +2711,20 @@ Ačiū</pre>
     </div>
     <div id="operacija62" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija62()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-13, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-7,51 €</p>
+        <p class="operacijosData">2026-07-13, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
-            <p>AMAZON LUXEMBOURG LU L</p>
+            <p>AMAZON LUXEMBOURG LU LU</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Užsakymas puslapyje „amazon.de“, sudarytas iš: „caslord Mobile ...“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-7,51 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2790,21 +2740,20 @@ Ačiū</pre>
     </div>
     <div id="operacija63" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija63()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-17, penktadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+4,00 €</p>
+        <p class="operacijosData">2026-07-17, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Matas Kasparavičius</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Mokėjimas už bilietą į koncertą „Muzikali lapė“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+4,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Mokėjimas už bilietą į koncertą „Muzikali lapė“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2816,21 +2765,20 @@ Ačiū</pre>
     </div>
     <div id="operacija64" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija64()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-17, penktadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+3,00 €</p>
+        <p class="operacijosData">2026-07-17, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Kazkas“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+3,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Kazkas“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2842,21 +2790,20 @@ Ačiū</pre>
     </div>
     <div id="operacija65" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija65()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-07-17, penktadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+0,51 €</p>
+        <p class="operacijosData">2026-07-17, penktadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Ausis“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+0,51 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Ausis“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2868,21 +2815,20 @@ Ačiū</pre>
     </div>
     <div id="operacija66" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija66()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-02, sekmadienis</p>
+        <p class="operacijosSuma islaidos">-97,58 €</p>
+        <p class="operacijosData">2026-08-02, sekmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Matas Kasparavičius (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Skola už kelionę Amsterdame, NL</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-97,58 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2894,21 +2840,20 @@ Ačiū</pre>
     </div>
     <div id="operacija67" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija67()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-03, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+97,58 €</p>
+        <p class="operacijosData">2026-08-03, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Amsterdam“</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+97,58 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pervedimas iš sąskaitos LT037300010168803573 - „Amsterdam“</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2920,21 +2865,20 @@ Ačiū</pre>
     </div>
     <div id="operacija68" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija68()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-03, pirmadienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+20,00 €</p>
+        <p class="operacijosData">2026-08-03, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Matas Kasparavičius (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Pelno už parduotą prekę „Garmin vìvomove 3 laikrodis“ dalis</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+20,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Pelno už parduotą prekę „Garmin vìvomove 3 laikrodis“ dalis</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2946,21 +2890,20 @@ Ačiū</pre>
     </div>
     <div id="operacija69" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija69()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-03, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-20,00 €</p>
+        <p class="operacijosData">2026-08-03, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-20,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -2972,21 +2915,20 @@ Ačiū</pre>
     </div>
     <div id="operacija70" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija70()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-16, sekmadienis</p>
+        <p class="operacijosSuma islaidos">-5,25 €</p>
+        <p class="operacijosData">2026-08-16, sekmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Pervedimas Ieva Kasparavičiūtė prašymu į sąskaitą LT03730001016880357</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-5,25 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -3002,21 +2944,20 @@ Ačiū</pre>
     </div>
     <div id="operacija71" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija71()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-24, pirmadienis</p>
+        <p class="operacijosSuma islaidos">-0,16 €</p>
+        <p class="operacijosData">2026-08-24, pirmadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2026-08-16 skolą „Pervedimas Ieva Kasparavičiūtė prašymu į sąskaitą LT03730001016880357“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,16 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -3028,21 +2969,20 @@ Ačiū</pre>
     </div>
     <div id="operacija72" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija72()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-25, antradienis</p>
+        <p class="operacijosSuma islaidos">-0,16 €</p>
+        <p class="operacijosData">2026-08-25, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>FINBONK</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Palūkanos už negrąžintą 2026-08-16 skolą „Pervedimas Ieva Kasparavičiūtė prašymu į sąskaitą LT03730001016880357“</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-0,16 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -3054,21 +2994,20 @@ Ačiū</pre>
     </div>
     <div id="operacija73" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija73()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-25, antradienis</p>
-        </div>
-        <div class="operacijosDuomenys">
+        <p class="operacijosSuma pajamos">+10,00 €</p>
+        <p class="operacijosData">2026-08-25, antradienis</p>
+        <div class="operacijosDuomenys moketojas">
             <h3>Mokėtojas</h3>
             <p>Ieva Kasparavičiūtė (grynieji)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
-            <p>Įmoka</p>
+            <h3>Gavėjas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP pajamos">+10,00 €</p>
+            <h3>Mokėjimo paskirtis</h3>
+            <p>Įmoka</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -3080,21 +3019,20 @@ Ačiū</pre>
     </div>
     <div id="operacija74" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija74()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>2026-08-26, trečiadienis</p>
+        <p class="operacijosSuma islaidos">-4,43 €</p>
+        <p class="operacijosData">2026-08-26, trečiadienis</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
             <h3>Gavėjas</h3>
             <p>Ieva Kasparavičiūtė (Swedbank AB)</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>Išmoka į sąskaitą LT037300010168803573</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP islaidos">-4,43 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
@@ -3110,21 +3048,20 @@ Ačiū</pre>
     </div>
     <div id="operacija75" class="operacijaWindow">
         <h2 ontouchstart onclick="closeOperacija75()"><i class="fa-solid fa-chevron-left"></i> Operacijos informacija</h2>
-        <div class="operacijosDuomenys operacijosData">
-            <h3>Data</h3>
-            <p>20XX-XX-XX, XXXXX</p>
+        <p class="operacijosSuma">0,00 €</p>
+        <p class="operacijosData">20XX-XX-XX, XXXXX</p>
+        <div class="operacijosDuomenys moketojas">
+            <h3>Mokėtojas</h3>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
+            <h5 class="operFinbonkPinigine">&copy; FINBONK piniginė</h5>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Gavėjas/Mokėtojas</h3>
+            <h3>Gavėjas</h3>
             <p>XXXXX</p>
         </div>
         <div class="operacijosDuomenys">
-            <h3>Paskirtis</h3>
+            <h3>Mokėjimo paskirtis</h3>
             <p>XXXXX</p>
-        </div>
-        <div class="operacijosDuomenys">
-            <h3>Suma</h3>
-            <p class="boldP">0,00 €</p>
         </div>
         <div class="isklotine">
             <h3>Išklotinė</h3>
