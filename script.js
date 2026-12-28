@@ -233,33 +233,6 @@ function loadFunction(){
         document.getElementById('createdByMatas').style.opacity = '0';
     }, 3100);
 }
-function puplis(){
-    document.getElementById('puplis').style.bottom = '-50%';
-    setTimeout(() => {
-        document.getElementById('puplis').style.bottom = '-30%';
-    }, 1000);
-    setTimeout(() => {
-        document.getElementById('puplis').style.bottom = '0';
-    }, 2000);
-    setTimeout(() => {
-        document.getElementById('puplis').style.transform = 'rotate(-30deg)';
-    }, 2500);
-    setTimeout(() => {
-        document.getElementById('puplis').style.transform = 'rotate(30deg)';
-    }, 2700);
-    setTimeout(() => {
-        document.getElementById('puplis').style.transform = 'rotate(-30deg)';
-    }, 2900);
-    setTimeout(() => {
-        document.getElementById('puplis').style.transform = 'rotate(30deg)';
-    }, 3100);
-    setTimeout(() => {
-        document.getElementById('puplis').style.transform = 'rotate(0)';
-    }, 3300);
-    setTimeout(() => {
-        document.getElementById('puplis').style.bottom = '-200%';
-    }, 3500);
-}
 function closeNotUpdated(){
     document.getElementById('notUpdated').style.opacity = '0';
     document.getElementById('notUpdated').style.transform = 'scale(0.95)';
@@ -1879,7 +1852,6 @@ function check(form)
             document.getElementById('taskelis4').style.backgroundColor = '#ebebeb';
             document.getElementById('taskelis5').style.backgroundColor = '#ebebeb';
             document.getElementById('taskelis6').style.backgroundColor = '#ebebeb';
-            puplis();
         }, 3300);
         setTimeout(() => {
             document.getElementById('loginTimeRemaining').innerHTML = '59:59';
