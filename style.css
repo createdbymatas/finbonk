@@ -1914,12 +1914,21 @@ input::-webkit-inner-spin-button {
     top: 10px;
 }
 .operName{
-    width: calc(100vw - 250px);
+    width: 100%;
     overflow: hidden;
     white-space: nowrap;
-    display: inline-block;
     text-overflow: ellipsis;
-    margin-bottom: -5px;
+    margin: 0;
+    padding-right: 15px;
+}
+.operacija > div {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.operacija .boldP {
+    flex-shrink: 0;
+    white-space: nowrap;
+    margin: 0;
 }
 .pajamos{
     color: forestgreen;
