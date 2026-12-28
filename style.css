@@ -339,10 +339,43 @@ body{
     padding-top: 12px;
     margin-right: 10px;
 }
+#userScreenLogo{
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    right: 0;
+    padding: 15px;
+    z-index: 10;
+}
+#userScreenLogo h1{
+    font-size: 30px;
+}
 #userScreen p{
     color: #202020;
     font-size: 20px;
     cursor: default;
+}
+#loginWithPin{
+    background-color: #6f4827;
+    color: white;
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 25px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+    position: absolute;
+    bottom: 240px;
+}
+#loginWithPin:hover{
+    opacity: 0.7;
+}
+#loginWithPin:active{
+    opacity: 0.2;
 }
 #keypad{
     width: 260px; 
@@ -360,6 +393,8 @@ body{
     flex-direction: column;
     position: relative;
     transition: 0.3s;
+    opacity: 0;
+    pointer-events: none;
 }
 #keypad div{
     transition: 0.3s;
@@ -534,9 +569,6 @@ h4{
 }
 .fa-chevron-right{
     font-size: 13px;
-}
-.fa-chevron-right2{
-    font-size: 16px;
 }
 .fa-chevron-left{
     font-size: 22px;
@@ -2381,6 +2413,12 @@ form{
         opacity: 1;
     }
     #notUpdated button:active{
+        opacity: 0.2;
+    }
+    #loginWithPin:hover{
+        opacity: 1;
+    }
+    #loginWithPin:active{
         opacity: 0.2;
     }
     #keypad button:hover{

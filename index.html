@@ -59,13 +59,17 @@
         <p class="boldP" id="copyPlaceholder"></p>
     </div>
     <div id="userScreen">
+        <div id="userScreenLogo">
+            <h1>&copy; FINBONK</h1>
+        </div>
         <h1>Malonu Jus vėl matyti,</h1>
         <div id="profilisLogin">
             <i class="fa-solid fa-otter profileIcon"></i>
             <p>Ieva Kasparavičiūtė</p>
         </div>
+        <button id="loginWithPin" ontouchstart onclick="loginWithPin()">Prisijungti su PIN kodu</button>
         <div id="keypad">
-            <p>Prisijunkite su PIN kodu:</p>
+            <p>Įveskite PIN kodą</p>
             <input type="text" id="checkDigit" style="display: none;">
             <form>
                 <input type="text" name="pin" id="kodas">
@@ -101,13 +105,13 @@
         </div>
     </div>
 
-    <img src="puplis.png" alt="Puplis" id="puplis">
+    
 
     <div id="notUpdated">
         <h1><i class="fa-regular fa-circle-xmark"></i> Oops !</h1>
         <h2>Atrodo, kažkas nutiko ne taip</h2>
         <p style="font-weight: 600;">Nepavyko atnaujinti sistemos duomenų.</p>
-        <p>Šiuo metu matote informaciją, paskutinį kartą atnaujintą: <span>2026-08-30 at 13:58</span>.</p>
+        <p>Šiuo metu matote informaciją, paskutinį kartą atnaujintą: <span>2026-XX-XX at XX:XX</span>.</p>
         <p style="margin-top: 25px;">Jei šį pranešimą matote ilgą laiką, prašytume pranešti apie jį mums. Ačiū</p>
         <p>Atsiprašome už nepatogumus.</p>
         <button onclick="closeNotUpdated()"><i class="fa-regular fa-thumbs-up"></i> Supratau, uždaryti</button>
@@ -115,6 +119,7 @@
 
     <nav>
         <h1>&copy; FINBONK</h1>
+        <img src="puplis.png" alt="Puplis" id="puplis">
         <h1 ontouchstart id="account" onclick="openSettings()"><i class="fa-solid fa-otter"></i> Ieva K<span id="nameDot1">.</span><span id="surname1">asparavičiūtė</span></h1>
         <h1 ontouchstart id="accountX" onclick="closeSettings()"><i class="fa-solid fa-xmark"></i> Ieva K<span id="nameDot2">.</span><span id="surname2">asparavičiūtė</span></h1>
         <p id="unreadNotifs">&#x25CF;</p>
@@ -128,7 +133,7 @@
         <button ontouchstart id="payOut" onclick="openIsmoka()"><i class="fa-solid fa-arrow-up"></i> Išmokėti</button>
         <button ontouchstart id="receivePayment" onclick="openReceivePaymentWindow()"><i class="fa-solid fa-arrow-down"></i> Gauti mokėjimą</button>
         <div ontouchstart id="operations" onclick="openOperations()">
-            <p class="boldP">Operacijos <i class="fa-solid fa-chevron-right"></i></p>
+            <p class="boldP">Operacijos</p>
         </div>
         <div id="skolos">
             <div>
@@ -140,7 +145,7 @@
         </div>
     </div>
     <div ontouchstart id="apyvarta" onclick="openApyvarta()">
-        <h3>Apyvarta <i class="fa-solid fa-chevron-right fa-chevron-right2"></i></h3>
+        <h3>Apyvarta</h3>
         <p id="apyvartaMonth">Šį mėnesį (<span id="thisMonth">20XX XXXXX</span>): <b id="apyvartaThisMonth">XX,.XX €</b></p>
         <div id="gautaIsleistaDiv">
             <p>Gauta: <b id="gauta1">XX,XX €</b></p>

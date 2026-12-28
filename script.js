@@ -97,6 +97,17 @@ $input.addEventListener("keypress", e => {
     }
 });
 
+function loginWithPin(){
+    document.getElementById('loginWithPin').style.opacity = '0';
+    setTimeout(() => {
+        document.getElementById('loginWithPin').style.display = 'none';
+        document.getElementById('keypad').style.opacity = '1';
+    }, 300);
+    setTimeout(() => {
+        document.getElementById('keypad').style.pointerEvents = 'all';
+    }, 500);
+}
+
 
 
 let currentBalanceDot = document.getElementById('currentBalance').innerHTML;
@@ -797,6 +808,11 @@ function logout(){
         document.getElementById('operacija68').style.right = '-100%';
         document.getElementById('operacija69').style.right = '-100%';
         document.getElementById('operacija70').style.right = '-100%';
+        document.getElementById('operacija71').style.right = '-100%';
+        document.getElementById('operacija72').style.right = '-100%';
+        document.getElementById('operacija73').style.right = '-100%';
+        document.getElementById('operacija74').style.right = '-100%';
+        document.getElementById('operacija75').style.right = '-100%';
         document.getElementById('ismoka').style.right = '-100%';
         document.getElementById('pranesimas1').style.top = '100%';
     }, 310);
@@ -1852,6 +1868,10 @@ function check(form)
             document.getElementById('taskelis4').style.backgroundColor = '#ebebeb';
             document.getElementById('taskelis5').style.backgroundColor = '#ebebeb';
             document.getElementById('taskelis6').style.backgroundColor = '#ebebeb';
+            document.getElementById('loginWithPin').style.opacity = '1';
+            document.getElementById('loginWithPin').style.display = 'block';
+            document.getElementById('keypad').style.opacity = '0';
+            document.getElementById('keypad').style.pointerEvents = 'none';
         }, 3300);
         setTimeout(() => {
             document.getElementById('loginTimeRemaining').innerHTML = '59:59';
