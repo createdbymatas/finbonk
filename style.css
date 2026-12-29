@@ -1438,6 +1438,78 @@ h4{
     padding-right: 5px;
 }
 
+
+
+.pranesimasSubj{
+    width: 100%;
+    height: auto;
+    color: #202020;
+    background-color: #f5f5f5;
+    border-radius: 25px 25px 5px 5px;
+    padding: 15px;
+    margin-top: 5px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pranesimasText{
+    width: 100%;
+    height: auto;
+    color: #202020;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 5px;
+    position: relative;
+    font-size: 17px;
+}
+.pranesimasInfo{
+    width: 100%;
+    height: auto;
+    color: #202020;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 5px;
+    position: relative;
+}
+.pranesimasInfo h3{
+    font-size: 18px;
+    cursor: default;
+}
+.pranesimasInfo p{
+    font-size: 20px;
+    cursor: default;
+}
+.pranesimasMarkAsUnread{
+    width: 100%;
+    height: auto;
+    color: #f5f5f5;
+    background-color: #6f4827;
+    border-radius: 25px;
+    padding: 15px;
+    margin-top: 15px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transition: 0.3s;
+}
+.pranesimasMarkAsUnread:hover{
+    opacity: 0.7;
+}
+.pranesimasMarkAsUnread:active{
+    opacity: 0.2;
+}
+.pranesimasMarkAsUnread h3{
+    color: #f5f5f5;
+    font-size: 17px;
+    cursor: pointer;
+}
 #pranesimas1{
     width: 100%;
     height: 100%;
@@ -1462,92 +1534,6 @@ h4{
 }
 #pranesimas1 h2:active{
     opacity: 0.2;
-}
-#pranesimas1Subj{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 25px 25px 5px 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pranesimas1Text{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    font-size: 17px;
-}
-#pranesimas1Sender{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pranesimas1Sender p{
-    font-size: 20px;
-    text-align: right;
-}
-#pranesimas1Date{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px 5px 25px 25px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pranesimas1Date p{
-    font-size: 20px;
-    text-align: right;
-}
-#pranesimas1MarkAsUnread{
-    width: 100%;
-    height: auto;
-    color: #f5f5f5;
-    background-color: #6f4827;
-    border-radius: 25px;
-    padding: 15px;
-    margin-top: 15px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    transition: 0.3s;
-}
-#pranesimas1MarkAsUnread:hover{
-    opacity: 0.7;
-}
-#pranesimas1MarkAsUnread:active{
-    opacity: 0.2;
-}
-#pranesimas1MarkAsUnread h3{
-    color: #f5f5f5;
-    font-size: 17px;
-    cursor: pointer;
 }
 
 #pranesimas2{
@@ -1574,92 +1560,6 @@ h4{
 }
 #pranesimas2 h2:active{
     opacity: 0.2;
-}
-#pranesimas2Subj{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 25px 25px 5px 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pranesimas2Text{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    font-size: 17px;
-}
-#pranesimas2Sender{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pranesimas2Sender p{
-    font-size: 20px;
-    text-align: right;
-}
-#pranesimas2Date{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px 5px 25px 25px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pranesimas2Date p{
-    font-size: 20px;
-    text-align: right;
-}
-#pranesimas2MarkAsUnread{
-    width: 100%;
-    height: auto;
-    color: #f5f5f5;
-    background-color: #6f4827;
-    border-radius: 25px;
-    padding: 15px;
-    margin-top: 15px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    transition: 0.3s;
-}
-#pranesimas2MarkAsUnread:hover{
-    opacity: 0.7;
-}
-#pranesimas2MarkAsUnread:active{
-    opacity: 0.2;
-}
-#pranesimas2MarkAsUnread h3{
-    color: #f5f5f5;
-    font-size: 17px;
-    cursor: pointer;
 }
 
 #mokescioSkaiciuokle{
@@ -2451,46 +2351,22 @@ form{
     #mokescioSkaiciuokle h2:active{
         opacity: 0.2;
     }
+    .pranesimasMarkAsUnread:hover{
+        opacity: 1;
+    }
+    .pranesimasMarkAsUnread:active{
+        opacity: 0.2;
+    }
     #pranesimas1 h2:hover{
         opacity: 1;
     }
     #pranesimas1 h2:active{
         opacity: 0.2;
     }
-    #pranesimas1Sender{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #pranesimas1Sender h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #pranesimas1Sender p{
-        width: 100%;
-        text-align: right;
-    }
-    #pranesimas1Date{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #pranesimas1Date h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #pranesimas1Date p{
-        width: 100%;
-        text-align: right;
-    }
-    #pranesimas1MarkAsUnread:hover{
+    #pranesimas2 h2:hover{
         opacity: 1;
     }
-    #pranesimas1MarkAsUnread:active{
+    #pranesimas2 h2:active{
         opacity: 0.2;
     }
     #finbonkWallet h2:hover{

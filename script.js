@@ -1520,7 +1520,9 @@ else {
 }
 function openPranesimas1(){
     document.getElementById('pranesimas1').style.top = '0';
+    document.cookie = "pranesimas1=read; expires=Sat, 01 Jan 2030 00:00:00 UTC";
     closeNotifications();
+    pran1 = getCookie("pranesimas1");
     if (pran1 != "") {
         
     }
@@ -1531,7 +1533,6 @@ function openPranesimas1(){
         }
     }
     checkUnreadNotifs();
-    document.cookie = "pranesimas1=read; expires=Sat, 01 Jan 2030 00:00:00 UTC";
     document.getElementById("pran1Btn").style.fontWeight = "400";
     document.getElementById("pran1Unread").style.display = "none";
 }
@@ -1568,7 +1569,9 @@ else {
 }
 function openPranesimas2(){
     document.getElementById('pranesimas2').style.top = '0';
+    document.cookie = "pranesimas2=read; expires=Sat, 01 Jan 2030 00:00:00 UTC";
     closeNotifications();
+    pran2 = getCookie("pranesimas2");
     if (pran2 != "") {
         
     }
@@ -1579,7 +1582,6 @@ function openPranesimas2(){
         }
     }
     checkUnreadNotifs();
-    document.cookie = "pranesimas2=read; expires=Sat, 01 Jan 2030 00:00:00 UTC";
     document.getElementById("pran2Btn").style.fontWeight = "400";
     document.getElementById("pran2Unread").style.display = "none";
 }
