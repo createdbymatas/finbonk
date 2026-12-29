@@ -120,8 +120,8 @@
     <nav>
         <h1>&copy; FINBONK</h1>
         <img src="puplis.png" alt="Puplis" id="puplis">
-        <h1 ontouchstart id="account" onclick="openSettings()"><i class="fa-solid fa-otter"></i> Ieva K<span id="nameDot1">.</span><span id="surname1">asparavičiūtė</span></h1>
-        <h1 ontouchstart id="accountX" onclick="closeSettings()"><i class="fa-solid fa-xmark"></i> Ieva K<span id="nameDot2">.</span><span id="surname2">asparavičiūtė</span></h1>
+        <h1 ontouchstart id="account" onclick="openSettings()"><i class="fa-solid fa-otter"></i> IEVA K<span id="nameDot1">.</span><span id="surname1">ASPARAVIČIŪTĖ</span></h1>
+        <h1 ontouchstart id="accountX" onclick="closeSettings()"><i class="fa-solid fa-xmark"></i> IEVA K<span id="nameDot2">.</span><span id="surname2">ASPARAVIČIŪTĖ</span></h1>
         <p id="unreadNotifs">&#x25CF;</p>
         <i ontouchstart class="fa-solid fa-bell" id="notifications" onclick="openNotifications()"></i>
         <i ontouchstart class="fa-solid fa-xmark" id="notificationsX" onclick="closeNotifications()"></i>
@@ -130,8 +130,6 @@
     <div id="pinigines">
         <h3>&copy; FINBONK piniginė</h3>
         <p id="balanceInOverview" style="font-size: 30px;">XX,XX €</p>
-        <button ontouchstart id="payOut" onclick="openIsmoka()"><i class="fa-solid fa-arrow-up"></i> Išmokėti</button>
-        <button ontouchstart id="receivePayment" onclick="openReceivePaymentWindow()"><i class="fa-solid fa-arrow-down"></i> Gauti mokėjimą</button>
         <div ontouchstart id="operations" onclick="openOperations()">
             <p class="boldP"><i class="fa-solid fa-money-bills"></i> Operacijos</p>
         </div>
@@ -142,6 +140,10 @@
             </div>
             <p id="grazinimoTerminas">grąžinti iki: <span id="grazintiIki">20XX-XX-XX XX:XX</span> <i ontouchstart onclick="showReturnUntilInfo()" class="fa-regular fa-circle-question returnUntilQuestionI"></i></p>
             <p id="priskaiciuotosPalukanos">priskaičiuotos palūkanos: <span id="palukanos">XX,XX €</span> <i ontouchstart onclick="showInterestRateInfo()" class="fa-regular fa-circle-question interestRateQuestionI"></i></p>
+        </div>
+        <div id="accountButtons">
+            <button ontouchstart id="payOut" onclick="openIsmoka()"><i class="fa-solid fa-arrow-up"></i> Išmokėti</button>
+            <button ontouchstart id="receivePayment" onclick="openReceivePaymentWindow()"><i class="fa-solid fa-arrow-down"></i> Gauti mokėjimą</button>
         </div>
     </div>
     <div ontouchstart id="apyvarta" onclick="openApyvarta()">
@@ -278,23 +280,23 @@ Ačiū</pre>
     </div>
     <div id="kontaktineInformacija">
         <h2 ontouchstart onclick="closeContactInfo()"><i class="fa-solid fa-xmark"></i> Kontaktinė informacija</h2>
-        <div id="pilnasVardas">
+        <div class="kontaktiniaiDuomenys" style="border-radius: 25px 25px 5px 5px;">
             <h3>Pilnas vardas</h3>
-            <p>Ieva Kasparavičiūtė</p>
+            <p>IEVA KASPARAVIČIŪTĖ</p>
         </div>
-        <div id="lytisIvardziai">
+        <div class="kontaktiniaiDuomenys">
             <h3>Lytis, įvardžiai</h3>
             <p>Moteris, ji / ją / jos</p>
         </div>
-        <div id="susietaSaskaita">
+        <div class="kontaktiniaiDuomenys">
             <h3>Susieta sąskaita</h3>
             <p>LT037300010168803573, Swedbank AB</p>
         </div>
-        <div id="elPastas">
+        <div class="kontaktiniaiDuomenys">
             <h3>El. paštas</h3>
             <p>ievakasparav@gmail.com</p>
         </div>
-       <div id="whatsapp">
+       <div class="kontaktiniaiDuomenys">
             <h3>„WhatsApp“</h3>
             <p>Ieva, +370 621 81769</p>
         </div>

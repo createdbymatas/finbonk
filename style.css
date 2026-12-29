@@ -606,6 +606,14 @@ h4{
     font-size: 30px;
     color: #6f4827;
 }
+#accountButtons{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 15px;
+}
 #payOut{
     background-color: #6f4827;
     color: #f5f5f5;
@@ -617,9 +625,6 @@ h4{
     padding-right: 10px;
     font-size: 17px;
     cursor: pointer;
-    position: absolute;
-    right: 15px;
-    top: 10px;
     transition: 0.3s;
 }
 #payOut:hover{
@@ -639,9 +644,9 @@ h4{
     padding-right: 10px;
     font-size: 17px;
     cursor: pointer;
-    position: absolute;
-    right: 15px;
-    top: 42px;
+    /* position: absolute; */
+    /* right: 15px; */
+    /* top: 42px; */
     transition: 0.3s;
 }
 #receivePayment:hover{
@@ -1390,24 +1395,7 @@ h4{
 #kontaktineInformacija h2:active{
     opacity: 0.2;
 }
-#pilnasVardas{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 25px 25px 5px 5px;
-    padding: 15px;
-    margin-top: 10px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#pilnasVardas p{
-    font-size: 20px;
-    text-align: right;
-}
-#lytisIvardziai{
+.kontaktiniaiDuomenys{
     width: 100%;
     height: auto;
     color: #202020;
@@ -1416,64 +1404,14 @@ h4{
     padding: 15px;
     margin-top: 5px;
     position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
-#lytisIvardziai p{
+.kontaktiniaiDuomenys h3{
+    font-size: 18px;
+    cursor: default;
+}
+.kontaktiniaiDuomenys p{
     font-size: 20px;
-    text-align: right;
-}
-#susietaSaskaita{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#susietaSaskaita p{
-    font-size: 20px;
-    text-align: right;
-}
-#elPastas{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#elPastas p{
-    font-size: 20px;
-    text-align: right;
-}
-#whatsapp{
-    width: 100%;
-    height: auto;
-    color: #202020;
-    background-color: #f5f5f5;
-    border-radius: 5px 5px 25px 25px;
-    padding: 15px;
-    margin-top: 5px;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#whatsapp p{
-    font-size: 20px;
-    text-align: right;
+    cursor: default;
 }
 #personalInfoChange{
     font-size: 17px;
@@ -2203,13 +2141,14 @@ form{
     padding: 15px;
     margin-top: 5px;
     position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+}
+.ismokosDuomenys h3{
+    font-size: 18px;
+    cursor: default;
 }
 .ismokosDuomenys p{
     font-size: 20px;
-    text-align: right;
+    cursor: default;
 }
 .ismokosInformacija{
     width: 100%;
@@ -2220,6 +2159,9 @@ form{
     padding: 15px;
     margin-top: 5px;
     position: relative;
+}
+.ismokosInformacija h3{
+    font-size: 18px;
 }
 .ismokosInformacija p{
     font-size: 17px;
@@ -2336,102 +2278,6 @@ form{
     }
     #nameDot2{
         display: inline;
-    }
-    #pilnasVardas{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #pilnasVardas h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #pilnasVardas p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
-    }
-    #lytisIvardziai{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #lytisIvardziai h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #lytisIvardziai p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
-    }
-    #susietaSaskaita{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #susietaSaskaita h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #susietaSaskaita p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
-    }
-    #elPastas{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #elPastas h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #elPastas p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
-    }
-    #whatsapp{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    #whatsapp h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    #whatsapp p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
-    }
-    .ismokosDuomenys{
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding-top: 35px;
-    }
-    .ismokosDuomenys h3{
-        position: absolute;
-        left: 15px;
-        top: 15px;
-    }
-    .ismokosDuomenys p{
-        width: 100%;
-        text-align: right;
-        margin-top: 5px;
     }
     #notUpdated button:hover{
         opacity: 1;

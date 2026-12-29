@@ -188,10 +188,12 @@ setTimeout(() => {
 }, 2);
 setTimeout(() => {
     if (currentBalanceDot <= '0.00'){
-        document.getElementById('payOut').style.display = 'none';
+        document.getElementById('payOut').style.opacity = '0.2';
+        document.getElementById('payOut').style.pointerEvents = 'none';
     }
     else {
-        document.getElementById('payOut').style.display = 'block';
+        document.getElementById('payOut').style.opacity = '1';
+        document.getElementById('payOut').style.pointerEvents = 'all';
     }
 }, 3);
 setTimeout(() => {
