@@ -120,8 +120,7 @@
     <nav>
         <h1>&copy; FINBONK</h1>
         <img src="puplis.png" alt="Puplis" id="puplis">
-        <h1 ontouchstart id="account" onclick="openSettings()"><i class="fa-solid fa-otter"></i> IEVA K<span id="nameDot1">.</span><span id="surname1">ASPARAVIČIŪTĖ</span></h1>
-        <h1 ontouchstart id="accountX" onclick="closeSettings()"><i class="fa-solid fa-xmark"></i> IEVA K<span id="nameDot2">.</span><span id="surname2">ASPARAVIČIŪTĖ</span></h1>
+        <h1 ontouchstart id="account" onclick="openAccountWindow()"><i class="fa-solid fa-otter"></i> IEVA K<span id="nameDot1">.</span><span id="surname1">ASPARAVIČIŪTĖ</span></h1>
         <p id="unreadNotifs">&#x25CF;</p>
         <i ontouchstart class="fa-solid fa-bell" id="notifications" onclick="openNotifications()"></i>
         <i ontouchstart class="fa-solid fa-xmark" id="notificationsX" onclick="closeNotifications()"></i>
@@ -198,6 +197,24 @@ Mokėjimo paskirtis: FINBONK (Ieva Kasparavičiūtė).
 Ačiū</pre>
     </div>
 
+    <div id="accountWindowBg" ontouchstart onclick="closeAccountWindow()"></div>
+    <div id="accountWindow">
+        <p id="closeAccountWindowText" ontouchstart onclick="closeAccountWindow()">Norėdami uždaryti šį langą, spauskite čia</p>
+        <h1><i class="fa-regular fa-user"></i> Paskyra</h1>
+        <div ontouchstart class="paskyrosMygtukai" style="border-radius: 25px 25px 5px 5px; opacity: 0.2; pointer-events: none;">
+            <h3><i class="fa-solid fa-key"></i> Keisti PIN kodą</h3>
+        </div>
+        <div ontouchstart onclick="openProfileIcon()" class="paskyrosMygtukai">
+            <h3><i class="fa-solid fa-images"></i> Keisti profilio paveikslėlį</h3>
+        </div>
+        <div ontouchstart onclick="openContactInfo()" class="paskyrosMygtukai">
+            <h3><i class="fa-solid fa-id-card"></i> Peržiūrėti kontaktinę informaciją</h3>
+        </div>
+        <div ontouchstart onclick="logout()" class="paskyrosMygtukai" style="border-radius: 5px 5px 25px 25px;">
+            <h3><i class="fa-solid fa-arrow-right-from-bracket"></i> Atsijungti</h3>
+        </div>
+    </div>
+
     <div id="feeInfoBg" onclick="hideFeeInfo()"></div>
     <div id="feeInfo">
         <p id="feeInfoHideText" ontouchstart onclick="hideFeeInfo()">Norėdami uždaryti šį langą, spauskite čia</p>
@@ -229,21 +246,6 @@ Ačiū</pre>
 
 
 
-    <div id="settings">
-        <p>Paskyra</p>
-        <div style="pointer-events: none; opacity: 0.2;">
-            <i class="fa-solid fa-key"></i> Keisti PIN kodą
-        </div>
-        <div ontouchstart onclick="openProfileIcon()">
-            <i class="fa-solid fa-images"></i> Keisti profilio paveikslėlį
-        </div>
-        <div ontouchstart onclick="openContactInfo()">
-            <i class="fa-solid fa-id-card"></i> Peržiūrėti kontaktinę informaciją
-        </div>
-        <div ontouchstart onclick="logout()">
-            <i class="fa-solid fa-arrow-right-from-bracket"></i> Atsijungti
-        </div>
-    </div>
     <div id="notifs">
         <p>Pranešimai</p>
         <!-- <div style="pointer-events: none;">
@@ -296,7 +298,7 @@ Ačiū</pre>
             <h3>El. paštas</h3>
             <p>ievakasparav@gmail.com</p>
         </div>
-       <div class="kontaktiniaiDuomenys">
+       <div class="kontaktiniaiDuomenys" style="border-radius: 5px 5px 25px 25px;">
             <h3>„WhatsApp“</h3>
             <p>Ieva, +370 621 81769</p>
         </div>

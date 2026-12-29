@@ -298,24 +298,21 @@ function hideInterestRateInfo(){
 }
 
 
-function openSettings(){
-    document.getElementById('settings').style.transform = 'scale(1)';
-    document.getElementById('settings').style.opacity = '1';
-    document.getElementById('settings').style.top = '50px';
-    document.getElementById('settings').style.right = '60px';
-    document.getElementById('settings').style.pointerEvents = 'all';
-    document.getElementById('account').style.display = 'none';
-    document.getElementById('accountX').style.display = 'block';
+function openAccountWindow(){
+    document.getElementById('accountWindowBg').style.display = 'block';
+    setTimeout(() => {
+        document.getElementById('accountWindowBg').style.opacity = '1';
+        document.getElementById('accountWindow').style.bottom = '15px';
+    }, 10);
     closeNotifications();
 }
-function closeSettings(){
-    document.getElementById('settings').style.transform = 'scale(0.8)';
-    document.getElementById('settings').style.opacity = '0';
-    document.getElementById('settings').style.top = '36px';
-    document.getElementById('settings').style.right = '45px';
-    document.getElementById('settings').style.pointerEvents = 'none';
-    document.getElementById('account').style.display = 'block';
-    document.getElementById('accountX').style.display = 'none';
+function closeAccountWindow(){
+    document.getElementById('accountWindow').style.bottom = '-200%';
+    document.getElementById('accountWindowBg').style.opacity = '0';
+    setTimeout(() => {
+        document.getElementById('accountWindowBg').style.display = 'none';
+    }, 300);
+    closeNotifications();
 }
 
 function openNotifications(){
@@ -327,7 +324,6 @@ function openNotifications(){
     document.getElementById('notifications').style.transform = 'scale(0)';
     document.getElementById('notificationsX').style.transform = 'scale(1)';
     document.getElementById('unreadNotifs').style.opacity = '0';
-    closeSettings();
 }
 function closeNotifications(){
     document.getElementById('notifs').style.transform = 'scale(0.8)';
@@ -342,7 +338,6 @@ function closeNotifications(){
 
 function atidarytiKonsultacijas(){
     document.getElementById('addOnsRedirectBg').style.display = 'block';
-    closeSettings();
     closeNotifications();
     setTimeout(() => {
         document.getElementById('addOnsRedirectBg').style.opacity = '1';
@@ -362,7 +357,6 @@ function atidarytiKonsultacijas(){
 }
 function atidarytiKorteliuSkaitytuva(){
     document.getElementById('addOnsRedirectBg').style.display = 'block';
-    closeSettings();
     closeNotifications();
     setTimeout(() => {
         document.getElementById('addOnsRedirectBg').style.opacity = '1';
@@ -383,12 +377,11 @@ function atidarytiKorteliuSkaitytuva(){
 function openProfileIcon(){
     document.getElementById('kontaktineInformacija').style.top = '100%';
     document.getElementById('profilioPaveikslelis').style.top = '0';
-    closeSettings();
+    closeAccountWindow();
     closeNotifications();
 }
 function closeProfileIcon(){
     document.getElementById('profilioPaveikslelis').style.top = '100%';
-    closeSettings();
     closeNotifications();
 
     document.getElementById('kiwi').style.backgroundColor = '#ebebeb';
@@ -713,12 +706,11 @@ function keistiPaveiksleli(){
 function openContactInfo(){
     document.getElementById('profilioPaveikslelis').style.top = '100%';
     document.getElementById('kontaktineInformacija').style.top = '0';
-    closeSettings();
+    closeAccountWindow();
     closeNotifications();
 }
 function closeContactInfo(){
     document.getElementById('kontaktineInformacija').style.top = '100%';
-    closeSettings();
     closeNotifications();
 }
 function hideLoginPopup(){
@@ -730,7 +722,7 @@ function hideLoginPopup(){
 function logout(){
     document.cookie = "ieva=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;"
     document.getElementById('userScreen').style.display = 'flex';
-    closeSettings();
+    closeAccountWindow();
     closeNotifications();
     setTimeout(() => {
         document.getElementById('userScreen').style.opacity = '1';
@@ -837,7 +829,6 @@ function openReceivePaymentWindow(){
         document.getElementById('receivePaymentWindowBg').style.opacity = '1';
         document.getElementById('receivePaymentWindow').style.bottom = '15px';
     }, 10);
-    closeSettings();
     closeNotifications();
 }
 function closeReceivePaymentWindow(){
@@ -846,7 +837,6 @@ function closeReceivePaymentWindow(){
     setTimeout(() => {
         document.getElementById('receivePaymentWindowBg').style.display = 'none';
     }, 300);
-    closeSettings();
     closeNotifications();
 }
 function copyGavejas() {
@@ -883,22 +873,18 @@ function copyMessage() {
 }
 function openOperations(){
     document.getElementById('finbonkWallet').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperations(){
     document.getElementById('finbonkWallet').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openApyvarta(){
     document.getElementById('visaApyvarta').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeApyvarta(){
     document.getElementById('visaApyvarta').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 
@@ -906,751 +892,601 @@ function closeApyvarta(){
 
 function openOperacija1(){
     document.getElementById('operacija1').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija1(){
     document.getElementById('operacija1').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija2(){
     document.getElementById('operacija2').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija2(){
     document.getElementById('operacija2').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija3(){
     document.getElementById('operacija3').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija3(){
     document.getElementById('operacija3').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija4(){
     document.getElementById('operacija4').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija4(){
     document.getElementById('operacija4').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija5(){
     document.getElementById('operacija5').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija5(){
     document.getElementById('operacija5').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija6(){
     document.getElementById('operacija6').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija6(){
     document.getElementById('operacija6').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija7(){
     document.getElementById('operacija7').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija7(){
     document.getElementById('operacija7').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija8(){
     document.getElementById('operacija8').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija8(){
     document.getElementById('operacija8').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija9(){
     document.getElementById('operacija9').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija9(){
     document.getElementById('operacija9').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija10(){
     document.getElementById('operacija10').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija10(){
     document.getElementById('operacija10').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija11(){
     document.getElementById('operacija11').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija11(){
     document.getElementById('operacija11').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija12(){
     document.getElementById('operacija12').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija12(){
     document.getElementById('operacija12').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija13(){
     document.getElementById('operacija13').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija13(){
     document.getElementById('operacija13').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija14(){
     document.getElementById('operacija14').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija14(){
     document.getElementById('operacija14').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija15(){
     document.getElementById('operacija15').style.right = '0';
-    closeSettings();
 }
 function closeOperacija15(){
     document.getElementById('operacija15').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija16(){
     document.getElementById('operacija16').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija16(){
     document.getElementById('operacija16').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija17(){
     document.getElementById('operacija17').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija17(){
     document.getElementById('operacija17').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija18(){
     document.getElementById('operacija18').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija18(){
     document.getElementById('operacija18').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija19(){
     document.getElementById('operacija19').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija19(){
     document.getElementById('operacija19').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija20(){
     document.getElementById('operacija20').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija20(){
     document.getElementById('operacija20').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija21(){
     document.getElementById('operacija21').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija21(){
     document.getElementById('operacija21').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija22(){
     document.getElementById('operacija22').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija22(){
     document.getElementById('operacija22').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija23(){
     document.getElementById('operacija23').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija23(){
     document.getElementById('operacija23').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija24(){
     document.getElementById('operacija24').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija24(){
     document.getElementById('operacija24').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija25(){
     document.getElementById('operacija25').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija25(){
     document.getElementById('operacija25').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija26(){
     document.getElementById('operacija26').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija26(){
     document.getElementById('operacija26').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija27(){
     document.getElementById('operacija27').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija27(){
     document.getElementById('operacija27').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija28(){
     document.getElementById('operacija28').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija28(){
     document.getElementById('operacija28').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija29(){
     document.getElementById('operacija29').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija29(){
     document.getElementById('operacija29').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija30(){
     document.getElementById('operacija30').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija30(){
     document.getElementById('operacija30').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija31(){
     document.getElementById('operacija31').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija31(){
     document.getElementById('operacija31').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija32(){
     document.getElementById('operacija32').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija32(){
     document.getElementById('operacija32').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija33(){
     document.getElementById('operacija33').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija33(){
     document.getElementById('operacija33').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija34(){
     document.getElementById('operacija34').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija34(){
     document.getElementById('operacija34').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija35(){
     document.getElementById('operacija35').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija35(){
     document.getElementById('operacija35').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija36(){
     document.getElementById('operacija36').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija36(){
     document.getElementById('operacija36').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija37(){
     document.getElementById('operacija37').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija37(){
     document.getElementById('operacija37').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija38(){
     document.getElementById('operacija38').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija38(){
     document.getElementById('operacija38').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija39(){
     document.getElementById('operacija39').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija39(){
     document.getElementById('operacija39').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija40(){
     document.getElementById('operacija40').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija40(){
     document.getElementById('operacija40').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija41(){
     document.getElementById('operacija41').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija41(){
     document.getElementById('operacija41').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija42(){
     document.getElementById('operacija42').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija42(){
     document.getElementById('operacija42').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija43(){
     document.getElementById('operacija43').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija43(){
     document.getElementById('operacija43').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija44(){
     document.getElementById('operacija44').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija44(){
     document.getElementById('operacija44').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija45(){
     document.getElementById('operacija45').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija45(){
     document.getElementById('operacija45').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija46(){
     document.getElementById('operacija46').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija46(){
     document.getElementById('operacija46').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija47(){
     document.getElementById('operacija47').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija47(){
     document.getElementById('operacija47').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija48(){
     document.getElementById('operacija48').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija48(){
     document.getElementById('operacija48').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija49(){
     document.getElementById('operacija49').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija49(){
     document.getElementById('operacija49').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija50(){
     document.getElementById('operacija50').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija50(){
     document.getElementById('operacija50').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija51(){
     document.getElementById('operacija51').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija51(){
     document.getElementById('operacija51').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija52(){
     document.getElementById('operacija52').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija52(){
     document.getElementById('operacija52').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija53(){
     document.getElementById('operacija53').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija53(){
     document.getElementById('operacija53').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija54(){
     document.getElementById('operacija54').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija54(){
     document.getElementById('operacija54').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija55(){
     document.getElementById('operacija55').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija55(){
     document.getElementById('operacija55').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija56(){
     document.getElementById('operacija56').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija56(){
     document.getElementById('operacija56').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija57(){
     document.getElementById('operacija57').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija57(){
     document.getElementById('operacija57').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija58(){
     document.getElementById('operacija58').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija58(){
     document.getElementById('operacija58').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija59(){
     document.getElementById('operacija59').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija59(){
     document.getElementById('operacija59').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija60(){
     document.getElementById('operacija60').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija60(){
     document.getElementById('operacija60').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija61(){
     document.getElementById('operacija61').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija61(){
     document.getElementById('operacija61').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija62(){
     document.getElementById('operacija62').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija62(){
     document.getElementById('operacija62').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija63(){
     document.getElementById('operacija63').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija63(){
     document.getElementById('operacija63').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija64(){
     document.getElementById('operacija64').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija64(){
     document.getElementById('operacija64').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija65(){
     document.getElementById('operacija65').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija65(){
     document.getElementById('operacija65').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija66(){
     document.getElementById('operacija66').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija66(){
     document.getElementById('operacija66').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija67(){
     document.getElementById('operacija67').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija67(){
     document.getElementById('operacija67').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija68(){
     document.getElementById('operacija68').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija68(){
     document.getElementById('operacija68').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija69(){
     document.getElementById('operacija69').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija69(){
     document.getElementById('operacija69').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija70(){
     document.getElementById('operacija70').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija70(){
     document.getElementById('operacija70').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija71(){
     document.getElementById('operacija71').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija71(){
     document.getElementById('operacija71').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija72(){
     document.getElementById('operacija72').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija72(){
     document.getElementById('operacija72').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija73(){
     document.getElementById('operacija73').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija73(){
     document.getElementById('operacija73').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija74(){
     document.getElementById('operacija74').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija74(){
     document.getElementById('operacija74').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function openOperacija75(){
     document.getElementById('operacija75').style.right = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeOperacija75(){
     document.getElementById('operacija75').style.right = '-100%';
-    closeSettings();
     closeNotifications();
 }
 
@@ -1684,7 +1520,6 @@ else {
 }
 function openPranesimas1(){
     document.getElementById('pranesimas1').style.top = '0';
-    closeSettings();
     closeNotifications();
     if (pran1 != "") {
         
@@ -1702,7 +1537,6 @@ function openPranesimas1(){
 }
 function closePranesimas1(){
     document.getElementById('pranesimas1').style.top = '100%';
-    closeSettings();
     closeNotifications();
     checkUnreadNotifs();
 }
@@ -1734,7 +1568,6 @@ else {
 }
 function openPranesimas2(){
     document.getElementById('pranesimas2').style.top = '0';
-    closeSettings();
     closeNotifications();
     if (pran2 != "") {
         
@@ -1752,7 +1585,6 @@ function openPranesimas2(){
 }
 function closePranesimas2(){
     document.getElementById('pranesimas2').style.top = '100%';
-    closeSettings();
     closeNotifications();
     checkUnreadNotifs();
 }
@@ -1768,12 +1600,10 @@ function pranesimas2MarkAsUnread(){
 
 function openIsmoka(){
     document.getElementById('ismoka').style.bottom = '0';
-    closeSettings();
     closeNotifications();
 }
 function closeIsmoka(){
     document.getElementById('ismoka').style.bottom = '-100%';
-    closeSettings();
     closeNotifications();
 }
 function ismoketiSuma(){
