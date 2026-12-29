@@ -858,7 +858,7 @@ function copySaskaita() {
 function copyPaskirtis() {
     navigator.clipboard.writeText("FINBONK (Ieva Kasparavičiūtė)");
     document.getElementById('copiedTextAlert').style.top = '15px';
-    document.getElementById('copyPlaceholder').innerHTML = 'Paskirtis nukopijuota';
+    document.getElementById('copyPlaceholder').innerHTML = 'Mokėjimo paskirtis nukopijuota';
     setTimeout(() => {
         document.getElementById('copiedTextAlert').style.top = '-100px';
     }, 3010);
